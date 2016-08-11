@@ -3,7 +3,8 @@
     * [Objective]
                Connect people from all over the world from different backgrounds and with different experiences. This app will provide a platform of communication for people without access to postal services.
     * [Audience]
-               Students ages 14 - 25 with an interest in learning about and interacting with unique cultures.  
+               Students ages 14 - 18 with an interest in learning about and interacting with unique cultures.  
+               Will try to expand to groups (19-21) and (21-25) in later versions.
     * [Experience](#experience)
                As a normal user, I want to be able to write short messages to people with similar interests from around the world, so I can learn about what life is like in other places.
                As a power user, I want to be able to write long messages with pictures to people with similar interests from around the world, that I can help select, so I can interact and make friends with people in other parts of the world.
